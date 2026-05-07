@@ -3,8 +3,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // For Android emulator → localhost. Change to your machine IP for physical device.
 export const API_URL = __DEV__
-  ? 'http://10.0.2.2:5000'
-  : 'https://your-production-server.com';
+  ? 'http://10.0.2.2:5000'        // Android эмулятор
+  : 'http://89.125.199.229:8080'; // Prod сервер
 
 const api = axios.create({ baseURL: `${API_URL}/api`, timeout: 15_000 });
 
